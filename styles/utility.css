@@ -1,4 +1,4 @@
-/* utility first */
+
 .grid {
   display: grid;
 
@@ -15,5 +15,5 @@
 
 .gap-16 {
   gap: 16px;
-  
+
 }
