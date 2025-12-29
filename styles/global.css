@@ -45,6 +45,11 @@ h1, h2, h3 {
 
 }
 
+img {
+  max-width: 100%;
+
+}
+
 .container {
   max-width: 1280px;
   padding-inline: 32px;
@@ -52,13 +57,7 @@ h1, h2, h3 {
 
 }
 
-/* utility fist */
-.grid {
-  display: grid;
-
-}
-
-.grid-flow-col {
-  grid-auto-flow: column;
-
+main {
+  margin-top: 40px;
+  
 }
